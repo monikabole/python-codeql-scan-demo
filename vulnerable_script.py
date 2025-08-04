@@ -1,7 +1,7 @@
 import os
 
-def run_command():
+def vulnerable():
     user_input = input("Enter a command: ")
-    os.system(user_input)  # Vulnerable to command injection
+    os.system(user_input)  # CodeQL will flag this as command injection
 
-run_command()
+vulnerable()
